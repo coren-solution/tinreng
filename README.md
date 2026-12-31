@@ -22,7 +22,7 @@ Claude làm xong thì kết quả tự hiện lên góc màn hình Mac. Bạn đ
 ## Cần có
 
 - Mac chip Apple (M1 trở lên). Máy Intel chưa chạy được.
-- macOS 13 trở lên. Nền kính trong chỉ có từ macOS 26, máy cũ hơn dùng nền mờ.
+- macOS 13 trở lên. Nền kính trong chỉ có từ macOS 26, máy cũ hơn dùng nền mờ. Đã chạy thử trên macOS 15, 26 và 27; macOS 13 và 14 chưa thử.
 - [App Claude cho máy tính](https://claude.com/download), đã đăng nhập.
 
 ## Cài

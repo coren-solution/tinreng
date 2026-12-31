@@ -8,7 +8,7 @@ When Claude finishes something, the result appears in the corner of your Mac scr
 
 > **Trial build.** Expect bugs and changes. The interface is in Vietnamese only for now. Momki is an independent app and is not made by Anthropic.
 
-**You need:** a Mac with Apple silicon, macOS 13 or later, and the [Claude desktop app](https://claude.com/download).
+**You need:** a Mac with Apple silicon, macOS 13 or later (tested on 15, 26 and 27), and the [Claude desktop app](https://claude.com/download).
 
 **Install:** download the latest `Momki-….mcpb` from [Releases](../../releases), double-click it with Claude open, and confirm. Then ask Claude: `Use Momki to show "Hello" on my screen.`
 
