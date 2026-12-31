@@ -1,5 +1,5 @@
 name: Báo lỗi
-description: Nemi chạy sai hoặc không chạy
+description: Momki chạy sai hoặc không chạy
 labels: [bug]
 body:
   - type: markdown
@@ -11,7 +11,7 @@ body:
     validations: { required: true }
   - type: input
     id: ban
-    attributes: { label: Bản Nemi, description: Bấm vào Nemi, số bản nằm cạnh tên bảng, placeholder: 0.1.7 }
+    attributes: { label: Bản Momki, description: Bấm vào Momki, số bản nằm cạnh tên bảng, placeholder: 0.1.7 }
     validations: { required: true }
   - type: input
     id: may

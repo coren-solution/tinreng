@@ -1,8 +1,8 @@
 # Phần của bên khác
 
-Nemi dùng phông **Plus Jakarta Sans**, giấy phép SIL Open Font License 1.1. Phông vẫn theo giấy phép này, không theo giấy phép của Nemi.
+Momki dùng phông **Plus Jakarta Sans**, giấy phép SIL Open Font License 1.1. Phông vẫn theo giấy phép này, không theo giấy phép của Momki.
 
-Icon của Claude, Figma và các app khác hiện trên thẻ được lấy từ app đã cài trên máy bạn, không nằm trong file cài của Nemi.
+Icon của Claude, Figma và các app khác hiện trên thẻ được lấy từ app đã cài trên máy bạn, không nằm trong file cài của Momki.
 
 ```text
 Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
