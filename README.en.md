@@ -1,27 +1,121 @@
-# Tinreng
+<p align="center"><img src="anh/tinreng.png" width="112" alt="Tinreng's face: a black circle with two white eyes and a purple wave at the bottom"></p>
 
-When Claude finishes something, the result appears in the corner of your Mac screen, whatever app you are in.
+<h1 align="center">Tinreng</h1>
 
-[Tiếng Việt](README.md)
+<p align="center">
+  Hand Claude a task and get on with something else.<br>
+  Tinreng tells you when it needs you.
+</p>
 
-![Two finished images shown at the bottom right of the screen, with Tinreng below them](anh/hai-anh.png)
+<p align="center">
+  <a href="#what-it-does">What it does</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#your-data">Your data</a> ·
+  <a href="#when-something-is-off">Help</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="README.md">Tiếng Việt</a>
+</p>
 
-> **Trial build.** Expect bugs and changes. The interface is in Vietnamese only for now. Tinreng is an independent app and is not made by Anthropic.
+<p align="center">
+  <img src="anh/n-thu-en.svg" alt="Trial build">
+  <img src="anh/n-may-en.svg" alt="Apple silicon, macOS 13 or later">
+  <img src="anh/n-phi-en.svg" alt="Free">
+</p>
 
-**You need:** a Mac with Apple silicon, macOS 13 or later (tested on 15, 26 and 27), and the [Claude desktop app](https://claude.com/download).
+<p align="center"><a href="../../releases"><img src="anh/nut-tai-en.svg" alt="Download for Mac"></a></p>
 
-**Install:** download the latest `Tinreng-….mcpb` from [Releases](../../releases), double-click it with Claude open, and confirm. Then ask Claude: `Use Tinreng to show "Hello" on my screen.`
+<p align="center"><img src="anh/dau-trang.jpg" width="880" alt="While you write in a notes app, two images Claude just finished appear at the bottom right of the screen, with Tinreng below them"></p>
 
-**If macOS blocks it:** this trial build is not notarized by Apple, so some Macs may refuse to open it. Whether to go on is your call. Click **Done**, open **System Settings > Privacy & Security**, scroll to Security and click **Open Anyway** next to Tinreng. The button is there for about an hour after the block. Only do this for a file from this Releases page, and do not turn off macOS protection or run Terminal commands to "fix" it. See [Apple's guide](https://support.apple.com/en-us/102445).
+Tinreng is a small app in the corner of your Mac screen. When Claude finishes, hits an error or needs an answer, Tinreng shows it right away, whatever app you are in.
 
-**Permissions:** none at install. macOS asks when they are needed: folder access when Claude puts a file from Documents, Desktop or Downloads on a card, and Screen Recording when you first use the area capture button. Refusing either leaves the rest working. macOS may ask again after an update.
+> Expect bugs and changes. The interface is in Vietnamese only for now. Tinreng is made by Coren Solution and is not an Anthropic product.
 
-**Cloud chats:** Tinreng runs on your Mac, so each new cloud chat has to be connected to your computer once.
+## What it does
 
-**Data:** Tinreng has no server and sends nothing to its author. Your last 20 results stay on your Mac. See [PRIVACY.md](PRIVACY.md).
+<table>
+  <tr>
+    <td width="50%"><img src="anh/xong.jpg" alt="A card saying a report is done, with a button to open it"></td>
+    <td width="50%"><img src="anh/hong.jpg" alt="A card saying a website could not be deployed, with a button to open the faulty file"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Know when it is done.</b> A card with a button that opens the result. If you are typing, the card waits until you stop.</td>
+    <td valign="top"><b>Know when it fails.</b> Cards for failed or waiting tasks stay until you look. Others close after 20 seconds, which you can change.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="anh/gop-y.jpg" alt="A box drawn around a picture frame in an image, with a typed note asking to remove it"></td>
+    <td width="50%"><img src="anh/gan-day.jpg" alt="The recent list with four results and their times"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Mark up the image itself.</b> Draw a box around what is wrong, type a line, press send. Tinreng copies your note with its position and opens the chat, ready for you to paste.</td>
+    <td valign="top"><b>Catch up later.</b> Click Tinreng for your last 20 results, or the documents you asked Claude to save for later.</td>
+  </tr>
+</table>
 
-**May break:** the button that returns to the right chat relies on undocumented Claude links.
+### Let Claude present
 
-**License:** free to try, for personal use and at work. No resale, redistribution or modified versions. The source is not open. See [LICENSE](LICENSE).
+<p align="center"><img src="anh/bang-lon.jpg" width="880" alt="A large board zoomed in on the monitor and lamp in an image, with one sentence of explanation below"></p>
+
+Ask Claude to explain or compare images and Tinreng opens a large board: one sentence per step, zoomed in on the part being discussed. You move on at your own pace.
+
+There is more: pick A or B right on the card, zoom images, go back to the right chat, mute everything during a meeting, and an optional clipboard history that is off until you turn it on.
+
+## Install
+
+You need the [Claude desktop app](https://claude.com/download), signed in.
+
+1. Download the latest `Tinreng-….mcpb` from [Releases](../../releases).
+2. Double-click it with Claude open and confirm. If that does nothing, use **Settings > Extensions > Advanced settings > Install Extension…**.
+3. In a new chat, ask: `Use Tinreng to show "Hello" on my screen.`
+
+<details>
+<summary><b>If macOS blocks it</b></summary>
+
+This trial build is not notarized by Apple, so some Macs may refuse to open it. Whether to go on is your call.
+
+1. Click **Done**, not Move to Trash.
+2. Open **System Settings > Privacy & Security** and scroll to Security.
+3. Click **Open Anyway** next to Tinreng. The button is there for about an hour after the block.
+
+Only do this for a file from this Releases page. Do not turn off macOS protection or run Terminal commands to "fix" Tinreng. See [Apple's guide](https://support.apple.com/en-us/102445).
+
+</details>
+
+<details>
+<summary><b>Cloud chats</b></summary>
+
+Tinreng runs on your Mac, so each new cloud chat has to be connected to your computer once. Your Mac must be awake with the Claude app open.
+
+</details>
+
+## Uninstall
+
+Right-click Tinreng and quit it, then remove it in Claude under **Settings > Extensions**. To delete its data, remove `~/Library/Application Support/TrungKetQua`.
+
+## Your data
+
+Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details, in Vietnamese: [PRIVACY.md](PRIVACY.md).
+
+No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, and for Screen Recording when you first use the area capture button. Refusing either leaves the rest working. macOS may ask again after an update.
+
+## What you need
+
+A Mac with Apple silicon and macOS 13 or later. Tested on macOS 15, 26 and 27; 13 and 14 are untested. Intel Macs and Windows are not supported yet.
+
+## When something is off
+
+- **Claude does not call Tinreng.** Claude decides when to use it and sometimes forgets. Ask for Tinreng by name.
+- **The chat button opens the wrong place.** It relies on undocumented Claude links and may break when Claude updates.
+- **You sent a note and nothing happened.** The note is only copied. Paste it into the chat and send.
+- **Anything else.** Open an [issue](../../issues/new/choose) and hide private details in screenshots.
+
+Still experimental: outlining the button you need to press in Chrome.
+
+## License
+
+Free to try, for personal use and at work. No resale, redistribution or modified versions. The source is not open. See [LICENSE](LICENSE) and [THIRD-PARTY.md](THIRD-PARTY.md).
+
+Pictures on this page show Tinreng's real interface over a sample desktop with sample data.
 
 Claude is a trademark of Anthropic. Mac and macOS are trademarks of Apple Inc. Chrome is a trademark of Google LLC. Tinreng is not affiliated with or endorsed by them.
+
+<p align="center"><sub>Coren Solution</sub></p>
