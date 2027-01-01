@@ -57,7 +57,7 @@ Tinreng is a small app in the corner of your Mac screen. When Claude finishes, h
 
 Ask Claude to explain or compare images and Tinreng opens a large board: one sentence per step, zoomed in on the part being discussed. You move on at your own pace.
 
-There is more: pick A or B right on the card, zoom images, go back to the right chat, mute everything during a meeting, and an optional clipboard history that is off until you turn it on.
+There is more: leave notes on a video at the exact second, pick A or B right on the card, zoom images, go back to the right chat, mute everything during a meeting, and an optional clipboard history that is off until you turn it on.
 
 ## Install
 
@@ -82,6 +82,22 @@ Only do this for a file from this Releases page. Do not turn off macOS protectio
 </details>
 
 <details>
+<summary><b>Let Tinreng paste your notes (optional)</b></summary>
+
+Without this, Tinreng copies the note and you press `⌘V`. To have it paste for you, allow it to control the Claude app. It only pastes; you always press Return.
+
+**macOS 27.3 or later**
+
+1. Open **System Settings > Privacy & Security > System & App Protection Override**.
+2. Click the info button next to Tinreng, add **Claude**, set it to **At Any Time**, then click **Done**.
+
+If you only click Allow in the macOS dialog, access is temporary and macOS asks again the next day. Do not choose **Bypass System Protections**; Tinreng does not need it.
+
+**Earlier macOS:** turn on Tinreng under **Privacy & Security > Accessibility**. We have not tested this on older Macs.
+
+</details>
+
+<details>
 <summary><b>Cloud chats</b></summary>
 
 Tinreng runs on your Mac, so each new cloud chat has to be connected to your computer once. Your Mac must be awake with the Claude app open.
@@ -96,7 +112,7 @@ Right-click Tinreng and choose **Quit Tinreng**, then remove it in Claude under 
 
 Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details: [PRIVACY.en.md](PRIVACY.en.md).
 
-No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, for Accessibility when you first send a note, so Tinreng can paste it into the chat, and for Screen Recording when you first use the area capture button. Accessibility is a broad permission, so leave it off if you are happy to paste yourself. Refusing either leaves the rest working. macOS may ask again after an update.
+No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, for control of the Claude app when you first send a note, so Tinreng can paste it into the chat, and for Screen Recording when you first use the area capture button. Leave control off if you are happy to paste yourself, especially before macOS 27.3, where it covers every app. While macOS is asking about a folder, the card waits for your answer. Refusing either leaves the rest working. macOS may ask again after an update.
 
 ## What you need
 
@@ -109,7 +125,7 @@ A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 2
 - **You sent a note and nothing happened.** Tinreng only pastes; you press Return. When it is not sure it has the right chat it does not paste, so press `⌘V` and send.
 - **Anything else.** Open an [issue](../../issues/new/choose) and hide private details in screenshots.
 
-Still experimental: notes on videos, and outlining the button you need to press in Chrome.
+Still experimental: outlining the button you need to press in Chrome.
 
 ## License
 

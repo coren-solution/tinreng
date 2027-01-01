@@ -60,6 +60,7 @@ Nhờ Claude giải thích hay so sánh hình, Tinreng mở bảng lớn: mỗi 
 ### Và những thứ nhỏ hơn
 
 - **Về đúng chỗ:** thẻ có nút mở lại đoạn chat, file, hoặc trang làm ra kết quả.
+- **Góp ý trên video:** quét vào chỗ cần sửa, Tinreng ghi lại đúng giây đó kèm hình.
 - **Chọn ngay trên thẻ:** Claude hỏi A hay B thì bấm luôn trên thẻ.
 - **Xem ảnh kỹ hơn:** phóng to, thu nhỏ ngay trong thẻ.
 - **Im khi cần:** đang họp thì tắt thông báo, kết quả vẫn nằm trong Gần đây.
@@ -88,6 +89,22 @@ Cài tiếp hay không là bạn quyết.
 4. Quay lại Claude, nhờ hiện câu "Xin chào" lần nữa.
 
 Chỉ làm vậy với file tải từ trang Releases này. Đừng tắt hẳn phần bảo vệ của macOS, và đừng chạy lệnh Terminal nào mà người khác bảo là để "sửa lỗi" Tinreng. Hướng dẫn của Apple: [Mở app an toàn trên máy Mac](https://support.apple.com/vi-vn/102445).
+
+</details>
+
+<details>
+<summary><b>Cho Tinreng dán góp ý hộ bạn (không bắt buộc)</b></summary>
+
+Không bật thì Tinreng vẫn chép sẵn, bạn bấm `⌘V` để dán. Muốn nó dán hộ thì cho phép nó điều khiển app Claude. Nó chỉ dán, bạn luôn là người bấm Enter.
+
+**macOS 27.3 trở lên**
+
+1. Mở **System Settings > Privacy & Security > System & App Protection Override**.
+2. Bấm nút thông tin cạnh Tinreng, thêm **Claude**, chọn **At Any Time**, rồi bấm **Done**.
+
+Chỉ bấm Allow trong hộp hỏi của macOS thì quyền là tạm, hôm sau máy hỏi lại. Đừng chọn **Bypass System Protections**, Tinreng không cần mức đó.
+
+**macOS cũ hơn:** bật Tinreng trong **Privacy & Security > Accessibility**. Cách này chưa thử trên máy cũ.
 
 </details>
 
@@ -123,11 +140,11 @@ Cài xong không phải cấp quyền nào. Dùng tới đâu macOS hỏi tới 
 
 | Quyền | Khi nào hỏi | Không cho thì mất gì |
 |---|---|---|
-| Đọc thư mục Tài liệu, Màn hình nền, Tải về, ổ ngoài | Claude đưa lên thẻ một file nằm ở đó | Thẻ có thể không xem trước được file |
-| Trợ năng | Bạn gửi góp ý lần đầu | Tinreng không dán hộ được, bạn tự dán bằng `⌘V` |
+| Đọc thư mục Tài liệu, Màn hình nền, Tải về, ổ ngoài | Claude đưa lên thẻ một file nằm ở đó | Thẻ có thể không xem trước được file. Máy đang hỏi thì thẻ đợi bạn trả lời rồi mới hiện |
+| Điều khiển app Claude (Trợ năng) | Bạn gửi góp ý lần đầu | Tinreng không dán hộ được, bạn tự dán bằng `⌘V` |
 | Ghi màn hình | Bạn bấm nút chụp vùng lần đầu | Chỉ mất nút chụp vùng |
 
-Quyền Trợ năng cho một app làm được khá nhiều trên máy, nên không cần dán hộ thì đừng bật. Tinreng dùng quyền này làm gì, không làm gì: xem [PRIVACY.md](PRIVACY.md).
+Không cần dán hộ thì đừng bật quyền điều khiển, nhất là trên macOS cũ hơn 27.3, nơi quyền này áp cho mọi app. Tinreng dùng quyền này làm gì, không làm gì: xem [PRIVACY.md](PRIVACY.md).
 
 Lên bản mới, macOS có thể hỏi lại các quyền này.
 
@@ -145,7 +162,7 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 - **Muốn biết khi có bản mới.** Tinreng chưa tự báo. Bấm **Watch > Custom > Releases** ở đầu trang này.
 - **Chỗ khác.** Mở [Issues](../../issues/new/choose). Trang này ai cũng đọc được, nên che thông tin riêng trong ảnh chụp trước khi gửi.
 
-Đang thử, chưa chắc chạy ổn: góp ý trên video, và khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
+Đang thử, chưa chắc chạy ổn: khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
 
 ## Giấy phép
 
