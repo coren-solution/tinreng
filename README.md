@@ -114,7 +114,7 @@ Chỉ bấm Allow trong hộp hỏi của macOS thì quyền là tạm, hôm sau
 Claude đôi khi quên. Dán đoạn này vào phần lời dặn chung (Instructions) trong Settings của Claude:
 
 ```text
-Khi làm xong một việc có thứ đáng xem (ảnh, file, câu trả lời cần biết), hoặc một việc chạy lâu đã xong hay bị hỏng, hãy dùng Tinreng báo lên màn hình Mac của tôi trước khi viết câu trả lời cuối: hien_ket_qua cho ảnh và câu ngắn, hien_danh_sach_file cho file, hien_viec_xong cho việc chạy lâu. Không thấy công cụ thì tìm theo tên. File đang ở cloud thì chép về máy Mac trước. Đừng gọi khi đang hỏi lại, làm dở hay chỉ trò chuyện. Không đưa mật khẩu, mã xác nhận, số tài khoản lên thẻ.
+Khi làm xong một việc có thứ đáng xem (ảnh, file, câu trả lời cần biết), hoặc một việc chạy lâu đã xong, bị hỏng hay phải chờ tôi mới làm tiếp được, hãy dùng Tinreng báo lên màn hình Mac của tôi trước khi viết câu trả lời cuối: hien_ket_qua cho ảnh và câu ngắn, hien_danh_sach_file cho file, hien_viec_xong cho việc chạy lâu hoặc đang chờ tôi. Không thấy công cụ thì tìm theo tên. File đang ở cloud thì chép về máy Mac trước. Đừng gọi khi chỉ hỏi thêm cho rõ, đang làm dở hay trò chuyện. Không đưa mật khẩu, mã xác nhận, số tài khoản lên thẻ.
 ```
 
 </details>

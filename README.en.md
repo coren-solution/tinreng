@@ -98,6 +98,17 @@ If you only click Allow in the macOS dialog, access is temporary and macOS asks 
 </details>
 
 <details>
+<summary><b>Help Claude remember Tinreng</b></summary>
+
+Claude sometimes forgets. Paste this into Instructions in Claude's Settings:
+
+```text
+When you finish something worth seeing (an image, a file, an answer I need), or a long task finishes, fails or cannot go on without me, show it on my Mac screen with Tinreng before you write your final reply: hien_ket_qua for images and short answers, hien_danh_sach_file for files, hien_viec_xong for long or waiting tasks. If you do not see the tools, search for them by name. Copy cloud files to my Mac first. Do not call it for clarifying questions, unfinished work or small talk. Never put passwords, codes or account numbers on a card.
+```
+
+</details>
+
+<details>
 <summary><b>Cloud chats</b></summary>
 
 Tinreng runs on your Mac, so each new cloud chat has to be connected to your computer once. Your Mac must be awake with the Claude app open.
