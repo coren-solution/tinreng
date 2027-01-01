@@ -13,7 +13,8 @@
 - Tinreng không có máy chủ, không có tài khoản, không gửi số liệu về cho người làm app.
 - Tinreng không đọc phím bạn gõ. Nó chỉ hỏi macOS lần gõ cuối cách đây bao lâu, để không hiện thẻ khi bạn đang gõ.
 - **Đã chép tắt sẵn.** Chưa bật thì Tinreng không đọc bộ nhớ chép. Bật rồi thì bảng này có thể chứa thứ riêng tư. Tinreng bỏ qua mục mà app nguồn đánh dấu là kín, như nhiều app quản lý mật khẩu làm. App nào chép mật khẩu mà không đánh dấu thì mục đó vẫn hiện trong bảng. Đừng ghim mật khẩu. Muốn tắt lại: bấm chuột phải vào nút Đã chép, chọn **Tắt phần Đã chép**. Claude không có công cụ nào để đọc bảng này.
-- **Quyền Ghi màn hình** chỉ cần cho nút chụp vùng, và macOS chỉ hỏi khi bạn bấm nút đó lần đầu. Không cho phép thì các phần khác vẫn chạy. macOS có thể ghi quyền này cho app Claude, nên tiện ích khác cài trong Claude cũng có thể dùng được. Ảnh chụp chỉ vào bộ nhớ chép, không tạo file.
+- **Quyền Ghi màn hình** chỉ cần cho nút chụp vùng, và macOS chỉ hỏi khi bạn bấm nút đó lần đầu. Không cho phép thì các phần khác vẫn chạy. Quyền này ghi cho Tinreng, không ghi cho app Claude. Ảnh chụp chỉ vào bộ nhớ chép, không tạo file.
+- **Quyền đọc thư mục:** Claude đưa lên thẻ một file trong Tài liệu, Màn hình nền, Tải về hoặc ổ ngoài thì macOS có thể hỏi bạn. Tinreng chỉ đọc file đó để xem trước, không gửi đi đâu.
 - Tinreng không xin quyền Trợ năng. Khi bảng Gần đây đang mở, nó để ý có cú bấm ra ngoài hay không để tự đóng. Khi khoanh nút, nó xem vị trí cửa sổ Chrome và để ý lúc bạn cuộn hoặc bấm chuột để biết khi nào cất vòng khoanh, không đọc trang, không lưu lại các cú bấm đó.
 - Nút trên thẻ chỉ mở app, file, trang web hoặc đoạn chat khi bạn bấm. Mở ra rồi thì theo quy định của nơi đó.
 - Đoạn chat với Claude vẫn theo chính sách của Anthropic. Tinreng không thay đổi điều đó.

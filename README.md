@@ -34,7 +34,25 @@ Claude làm xong thì kết quả tự hiện lên góc màn hình Mac. Bạn đ
 
 ### macOS chặn?
 
-Bản thử chưa được Apple xác nhận, nên macOS có thể chặn. Nếu bạn tin nguồn tải này: vào **System Settings > Privacy & Security**, kéo xuống phần Security, bấm **Open Anyway**, rồi thử lại. Không muốn làm bước này thì chờ bản đã được Apple xác nhận.
+Tinreng chưa được Apple kiểm, vì bản thử này chưa dùng tài khoản nhà phát triển trả phí. Nhiều máy cài xong là chạy, máy nào chặn thì sẽ báo đại ý "Apple không thể kiểm tra Tinreng để phát hiện phần mềm độc hại". Cài tiếp hay không là bạn quyết:
+
+1. Bấm **Xong**, đừng bấm Chuyển vào Thùng rác.
+2. Mở **Cài đặt hệ thống > Quyền riêng tư & Bảo mật** (System Settings > Privacy & Security), kéo xuống phần Bảo mật.
+3. Cạnh tên Tinreng, bấm **Vẫn mở** (Open Anyway), rồi nhập mật khẩu máy. Nút này chỉ có khoảng một tiếng sau lần bị chặn.
+4. Quay lại Claude, nhờ hiện câu "Xin chào" lần nữa.
+
+Chỉ làm vậy với file tải từ trang Releases này. Đừng tắt hẳn phần bảo vệ của macOS, và đừng chạy lệnh Terminal nào mà người khác bảo là để "sửa lỗi" Tinreng. Hướng dẫn của Apple: [Mở app an toàn trên máy Mac](https://support.apple.com/vi-vn/102445).
+
+### Tinreng xin quyền gì
+
+Cài xong không phải cấp quyền nào. Dùng tới đâu macOS hỏi tới đó, không cho thì các phần khác vẫn chạy.
+
+| Quyền | Khi nào hỏi | Không cho thì mất gì |
+|---|---|---|
+| Đọc thư mục Tài liệu, Màn hình nền, Tải về, ổ ngoài | Claude đưa lên thẻ một file nằm ở đó | Thẻ có thể không xem trước được file |
+| Ghi màn hình | Bạn bấm nút chụp vùng lần đầu | Chỉ mất nút chụp vùng |
+
+Lên bản mới, macOS có thể hỏi lại các quyền này.
 
 ### Để Claude nhớ gọi Tinreng
 

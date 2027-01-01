@@ -12,7 +12,9 @@ When Claude finishes something, the result appears in the corner of your Mac scr
 
 **Install:** download the latest `Tinreng-….mcpb` from [Releases](../../releases), double-click it with Claude open, and confirm. Then ask Claude: `Use Tinreng to show "Hello" on my screen.`
 
-**If macOS blocks it:** this build is not notarized by Apple. If you trust this download, open **System Settings > Privacy & Security** and choose **Open Anyway**. Otherwise, wait for a notarized build.
+**If macOS blocks it:** this trial build is not notarized by Apple, so some Macs may refuse to open it. Whether to go on is your call. Click **Done**, open **System Settings > Privacy & Security**, scroll to Security and click **Open Anyway** next to Tinreng. The button is there for about an hour after the block. Only do this for a file from this Releases page, and do not turn off macOS protection or run Terminal commands to "fix" it. See [Apple's guide](https://support.apple.com/en-us/102445).
+
+**Permissions:** none at install. macOS asks when they are needed: folder access when Claude puts a file from Documents, Desktop or Downloads on a card, and Screen Recording when you first use the area capture button. Refusing either leaves the rest working. macOS may ask again after an update.
 
 **Cloud chats:** Tinreng runs on your Mac, so each new cloud chat has to be connected to your computer once.
 
