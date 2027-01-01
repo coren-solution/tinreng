@@ -24,36 +24,36 @@
 
 <p align="center"><a href="../../releases"><img src="anh/nut-tai-en.svg" alt="Download for Mac"></a></p>
 
-<p align="center"><img src="anh/dau-trang.jpg" width="880" alt="While you write in a notes app, two images Claude just finished appear at the bottom right of the screen, with Tinreng below them"></p>
+<p align="center"><img src="anh/dau-trang-en.jpg" width="880" alt="While you write in a notes app, two images Claude just finished appear at the bottom right of the screen, with Tinreng below them"></p>
 
 Tinreng is a small app in the corner of your Mac screen. When Claude finishes, hits an error or needs an answer, Tinreng shows it right away, whatever app you are in.
 
-> Expect bugs and changes. The interface is in Vietnamese only for now. Tinreng is made by Coren Solution and is not an Anthropic product.
+> Expect bugs and changes. The interface comes in English and Vietnamese. Tinreng is made by Coren Solution and is not an Anthropic product.
 
 ## What it does
 
 <table>
   <tr>
-    <td width="50%"><img src="anh/xong.jpg" alt="A card saying a report is done, with a button to open it"></td>
-    <td width="50%"><img src="anh/hong.jpg" alt="A card saying a website could not be deployed, with a button to open the faulty file"></td>
+    <td width="50%"><img src="anh/xong-en.jpg" alt="A card saying a report is done, with a button to open it"></td>
+    <td width="50%"><img src="anh/hong-en.jpg" alt="A card saying a website could not be deployed, with a button to open the faulty file"></td>
   </tr>
   <tr>
     <td valign="top"><b>Know when it is done.</b> A card with a button that opens the result. If you are typing, the card waits until you stop.</td>
     <td valign="top"><b>Know when it fails.</b> Cards for failed or waiting tasks stay until you look. Others close after 20 seconds, which you can change.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="anh/gop-y.jpg" alt="A box drawn around a picture frame in an image, with a typed note asking to remove it"></td>
-    <td width="50%"><img src="anh/gan-day.jpg" alt="The recent list with four results and their times"></td>
+    <td width="50%"><img src="anh/gop-y-en.jpg" alt="A box drawn around a picture frame in an image, with a typed note asking to remove it"></td>
+    <td width="50%"><img src="anh/gan-day-en.jpg" alt="The recent list with four results and their times"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Mark up the image itself.</b> Draw a box around what is wrong, type a line, press send. Tinreng copies your note with its position and opens the chat, ready for you to paste.</td>
+    <td valign="top"><b>Mark up the image itself.</b> Draw a box around what is wrong, type a line, press send. Tinreng opens the right chat and pastes your note with its position, and you press Return. Without permission to paste, the note is still copied for you.</td>
     <td valign="top"><b>Catch up later.</b> Click Tinreng for your last 20 results, or the documents you asked Claude to save for later.</td>
   </tr>
 </table>
 
 ### Let Claude present
 
-<p align="center"><img src="anh/bang-lon.jpg" width="880" alt="A large board zoomed in on the monitor and lamp in an image, with one sentence of explanation below"></p>
+<p align="center"><img src="anh/bang-lon-en.jpg" width="880" alt="A large board zoomed in on the monitor and lamp in an image, with one sentence of explanation below"></p>
 
 Ask Claude to explain or compare images and Tinreng opens a large board: one sentence per step, zoomed in on the part being discussed. You move on at your own pace.
 
@@ -66,6 +66,7 @@ You need the [Claude desktop app](https://claude.com/download), signed in.
 1. Download the latest `Tinreng-….mcpb` from [Releases](../../releases).
 2. Double-click it with Claude open and confirm. If that does nothing, use **Settings > Extensions > Advanced settings > Install Extension…**.
 3. In a new chat, ask: `Use Tinreng to show "Hello" on my screen.`
+4. To change the language, right-click Tinreng and choose **Language**.
 
 <details>
 <summary><b>If macOS blocks it</b></summary>
@@ -89,13 +90,13 @@ Tinreng runs on your Mac, so each new cloud chat has to be connected to your com
 
 ## Uninstall
 
-Right-click Tinreng and quit it, then remove it in Claude under **Settings > Extensions**. To delete its data, remove `~/Library/Application Support/TrungKetQua`.
+Right-click Tinreng and choose **Quit Tinreng**, then remove it in Claude under **Settings > Extensions**. To delete its data, remove `~/Library/Application Support/TrungKetQua`.
 
 ## Your data
 
 Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details: [PRIVACY.en.md](PRIVACY.en.md).
 
-No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, and for Screen Recording when you first use the area capture button. Refusing either leaves the rest working. macOS may ask again after an update.
+No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, for Accessibility when you first send a note, so Tinreng can paste it into the chat, and for Screen Recording when you first use the area capture button. Accessibility is a broad permission, so leave it off if you are happy to paste yourself. Refusing either leaves the rest working. macOS may ask again after an update.
 
 ## What you need
 
@@ -105,10 +106,10 @@ A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 2
 
 - **Claude does not call Tinreng.** Claude decides when to use it and sometimes forgets. Ask for Tinreng by name.
 - **The chat button opens the wrong place.** It relies on undocumented Claude links and may break when Claude updates.
-- **You sent a note and nothing happened.** The note is only copied. Paste it into the chat and send.
+- **You sent a note and nothing happened.** Tinreng only pastes; you press Return. When it is not sure it has the right chat it does not paste, so press `⌘V` and send.
 - **Anything else.** Open an [issue](../../issues/new/choose) and hide private details in screenshots.
 
-Still experimental: outlining the button you need to press in Chrome.
+Still experimental: notes on videos, and outlining the button you need to press in Chrome.
 
 ## License
 

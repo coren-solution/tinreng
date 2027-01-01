@@ -28,7 +28,7 @@
 
 Tinreng là app nhỏ nằm ở góc màn hình Mac. Claude làm xong, gặp lỗi hay cần bạn trả lời thì Tinreng hiện lên ngay, dù bạn đang ở app nào. Không phải mở lại từng đoạn chat để xem việc nào xong.
 
-> Còn lỗi, còn thay đổi, giao diện mới có tiếng Việt. Tinreng do Coren Solution làm, không phải sản phẩm của Anthropic.
+> Còn lỗi, còn thay đổi, giao diện có tiếng Việt và tiếng Anh. Tinreng do Coren Solution làm, không phải sản phẩm của Anthropic.
 
 ## Làm được gì
 
@@ -46,7 +46,7 @@ Tinreng là app nhỏ nằm ở góc màn hình Mac. Claude làm xong, gặp l�
     <td width="50%"><img src="anh/gan-day.jpg" alt="Bảng Gần đây có bốn kết quả kèm giờ"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Góp ý ngay trên ảnh.</b> Kéo khung quanh chỗ chưa ưng, gõ một câu, bấm gửi. Tinreng chép sẵn góp ý kèm vị trí rồi mở đoạn chat, bạn dán vào là Claude biết sửa chỗ nào.</td>
+    <td valign="top"><b>Góp ý ngay trên ảnh.</b> Kéo khung quanh chỗ chưa ưng, gõ một câu, bấm gửi. Tinreng mở đúng đoạn chat và dán góp ý kèm vị trí vào ô gõ, bạn bấm Enter là gửi. Không cấp quyền dán hộ thì góp ý vẫn được chép sẵn.</td>
     <td valign="top"><b>Lỡ thì xem lại.</b> Bấm vào Tinreng để mở 20 kết quả gần nhất, hoặc những tài liệu bạn đã nhờ lưu vào Xem sau.</td>
   </tr>
 </table>
@@ -73,6 +73,7 @@ Cần có [app Claude cho máy tính](https://claude.com/download), đã đăng 
 2. Mở app Claude, bấm đúp vào file vừa tải, rồi bấm cài.
    Bấm đúp không được thì vào **Settings > Extensions > Advanced settings > Install Extension…** và chọn file.
 3. Mở một đoạn chat mới, gửi thử: `Dùng Tinreng hiện câu "Xin chào" lên màn hình.` Claude hỏi quyền dùng công cụ thì cho phép.
+4. Tinreng mở ra bằng tiếng Anh. Muốn đổi: bấm chuột phải vào Tinreng, chọn **Language > Tiếng Việt**.
 
 Tinreng chưa được Apple kiểm, vì bản thử này chưa dùng tài khoản nhà phát triển trả phí. Máy nào chặn thì xem mục dưới.
 
@@ -110,7 +111,7 @@ Tinreng nằm trên máy Mac, nên đoạn chat chạy trên cloud phải nối 
 
 ## Gỡ
 
-1. Bấm chuột phải vào Tinreng, chọn Thoát.
+1. Bấm chuột phải vào Tinreng, chọn **Thoát Tinreng** (Quit Tinreng).
 2. Trong app Claude, vào **Settings > Extensions**, gỡ Tinreng.
 3. Muốn xóa hết dữ liệu: trong Finder bấm `⇧⌘G`, dán `~/Library/Application Support/`, xóa thư mục `TrungKetQua`.
 
@@ -123,7 +124,10 @@ Cài xong không phải cấp quyền nào. Dùng tới đâu macOS hỏi tới 
 | Quyền | Khi nào hỏi | Không cho thì mất gì |
 |---|---|---|
 | Đọc thư mục Tài liệu, Màn hình nền, Tải về, ổ ngoài | Claude đưa lên thẻ một file nằm ở đó | Thẻ có thể không xem trước được file |
+| Trợ năng | Bạn gửi góp ý lần đầu | Tinreng không dán hộ được, bạn tự dán bằng `⌘V` |
 | Ghi màn hình | Bạn bấm nút chụp vùng lần đầu | Chỉ mất nút chụp vùng |
+
+Quyền Trợ năng cho một app làm được khá nhiều trên máy, nên không cần dán hộ thì đừng bật. Tinreng dùng quyền này làm gì, không làm gì: xem [PRIVACY.md](PRIVACY.md).
 
 Lên bản mới, macOS có thể hỏi lại các quyền này.
 
@@ -137,11 +141,11 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 
 - **Claude không gọi Tinreng.** Claude tự quyết lúc nào gọi nên có lúc quên. Nhắc thẳng "dùng Tinreng", hoặc dán đoạn lời dặn ở phần Cài.
 - **Nút về đoạn chat mở sai chỗ.** Nút này dựa vào dạng link của app Claude, không có trong tài liệu chính thức, Claude cập nhật là có thể hỏng. Gặp thì báo giúp.
-- **Gửi góp ý mà Claude không trả lời.** Góp ý mới được chép sẵn, bạn phải dán vào đoạn chat rồi gửi.
+- **Gửi góp ý mà Claude không trả lời.** Tinreng chỉ dán vào ô gõ, bạn phải tự bấm Enter. Không chắc đúng đoạn chat thì nó không dán, khi đó bấm `⌘V` rồi gửi.
 - **Muốn biết khi có bản mới.** Tinreng chưa tự báo. Bấm **Watch > Custom > Releases** ở đầu trang này.
 - **Chỗ khác.** Mở [Issues](../../issues/new/choose). Trang này ai cũng đọc được, nên che thông tin riêng trong ảnh chụp trước khi gửi.
 
-Đang thử, chưa chắc chạy ổn: khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
+Đang thử, chưa chắc chạy ổn: góp ý trên video, và khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
 
 ## Giấy phép
 
