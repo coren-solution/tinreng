@@ -136,7 +136,7 @@ A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 2
 - **You sent a note and nothing happened.** Tinreng only pastes; you press Return. When it is not sure it has the right chat it does not paste, so press `⌘V` and send.
 - **Anything else.** Open an [issue](../../issues/new/choose) and hide private details in screenshots.
 
-Still experimental: outlining the button you need to press in Chrome.
+Still experimental: the large board, picking an answer on the card, and outlining the button you need to press in Chrome.
 
 ## License
 

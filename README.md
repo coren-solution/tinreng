@@ -162,7 +162,7 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 - **Muốn biết khi có bản mới.** Tinreng chưa tự báo. Bấm **Watch > Custom > Releases** ở đầu trang này.
 - **Chỗ khác.** Mở [Issues](../../issues/new/choose). Trang này ai cũng đọc được, nên che thông tin riêng trong ảnh chụp trước khi gửi.
 
-Đang thử, chưa chắc chạy ổn: khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
+Đang thử, chưa chắc chạy ổn: bảng lớn, chọn đáp án ngay trên thẻ, và khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
 
 ## Giấy phép
 

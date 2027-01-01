@@ -1,8 +1,8 @@
 # Các bản · Changelog
 
-## Bản đầu tiên, chưa phát hành · First version, not released yet
+## 0.1.21
 
-Số bản và ngày ghi khi phát hành. The version number and date will be added on release.
+Bản dùng thử đầu tiên. First trial build.
 
 **Có gì**
 
