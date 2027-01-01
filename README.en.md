@@ -99,7 +99,7 @@ No permission is needed at install. macOS asks for folder access when Claude put
 
 ## What you need
 
-A Mac with Apple silicon and macOS 13 or later. Tested on macOS 15, 26 and 27; 13 and 14 are untested. Intel Macs and Windows are not supported yet.
+A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 26 and 27; the newest build is tested on macOS 27 only, and 13 and 14 are untested. Intel Macs and Windows are not supported yet.
 
 ## When something is off
 

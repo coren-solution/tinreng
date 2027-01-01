@@ -130,7 +130,7 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 ## Cần có
 
 - Mac chip Apple (M1 trở lên). Máy Intel chưa chạy được, Windows chưa có.
-- macOS 13 trở lên. Đã chạy thử trên macOS 15, 26 và 27; macOS 13 và 14 chưa thử. Nền kính trong chỉ có từ macOS 26, máy cũ hơn dùng nền mờ.
+- macOS 13 trở lên. Bản thử gần đây đã chạy trên macOS 15, 26 và 27, riêng bản mới nhất chỉ thử trên macOS 27; macOS 13 và 14 chưa thử. Nền kính trong chỉ có từ macOS 26, máy cũ hơn dùng nền mờ.
 - App Claude cho máy tính. Chưa dùng được với AI khác.
 
 ## Khi có gì không ổn
