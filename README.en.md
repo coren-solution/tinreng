@@ -93,7 +93,7 @@ Right-click Tinreng and quit it, then remove it in Claude under **Settings > Ext
 
 ## Your data
 
-Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details, in Vietnamese: [PRIVACY.md](PRIVACY.md).
+Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details: [PRIVACY.en.md](PRIVACY.en.md).
 
 No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, and for Screen Recording when you first use the area capture button. Refusing either leaves the rest working. macOS may ask again after an update.
 

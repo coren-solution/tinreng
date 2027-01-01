@@ -1,8 +1,8 @@
-name: Góp ý
-description: Muốn Tinreng làm thêm hoặc làm khác đi
+name: Suggestion · Góp ý
+description: Something Tinreng should do, or do differently · Muốn Tinreng làm thêm hoặc làm khác đi
 labels: [enhancement]
 body:
   - type: textarea
     id: viec
-    attributes: { label: Bạn đang làm việc gì thì thấy cần, description: Trang này ai cũng đọc được nên đừng ghi thông tin riêng }
+    attributes: { label: What were you doing when you needed it · Bạn đang làm việc gì thì thấy cần, description: "Anyone can read this page, so leave out private details · Trang này ai cũng đọc được nên đừng ghi thông tin riêng" }
     validations: { required: true }

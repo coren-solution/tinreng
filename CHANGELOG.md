@@ -1,8 +1,8 @@
-# Các bản
+# Các bản · Changelog
 
-## Bản đầu tiên, chưa phát hành
+## Bản đầu tiên, chưa phát hành · First version, not released yet
 
-Bản đầu tiên cho người dùng thử. Số bản và ngày ghi khi phát hành.
+Số bản và ngày ghi khi phát hành. The version number and date will be added on release.
 
 **Có gì**
 
@@ -10,9 +10,16 @@ Bản đầu tiên cho người dùng thử. Số bản và ngày ghi khi phát 
 - Góp ý ngay trên ảnh.
 - Bảng lớn để Claude trình bày từng phần.
 - Gần đây, Xem sau, và Bộ nhớ tạm (tắt sẵn).
+- Tiếng Anh và tiếng Việt.
 
-**Biết trước**
+**Biết trước:** Apple chưa kiểm bản này, có máy sẽ chặn. Cách mở ở [README](README.md#cài).
 
-- Apple chưa kiểm bản này, có máy sẽ chặn. Cách mở ở [README](README.md#cài).
-- Góp ý phải dán vào đoạn chat, chưa tự gửi được.
-- Giao diện chỉ có tiếng Việt.
+**What is in it**
+
+- Cards for finished, failed and waiting tasks; images, answers and file lists.
+- Notes drawn right on an image.
+- A large board for Claude to present step by step.
+- Recent results, saved for later, and clipboard history (off by default).
+- English and Vietnamese.
+
+**Known:** this build is not notarized by Apple, so some Macs will block it. See [how to open it](README.en.md#install).

@@ -1,22 +1,24 @@
-name: Báo lỗi
-description: Tinreng chạy sai hoặc không chạy
+name: Bug report · Báo lỗi
+description: Tinreng does something wrong or does not run · Tinreng chạy sai hoặc không chạy
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Trang này ai cũng đọc được. Hãy che tên, đường dẫn, nội dung riêng trong ảnh chụp trước khi gửi."
+      value: |
+        Anyone can read this page. Hide names, paths and private content in your screenshots first.
+        Trang này ai cũng đọc được. Hãy che tên, đường dẫn, nội dung riêng trong ảnh chụp trước khi gửi.
   - type: textarea
     id: loi
-    attributes: { label: Chuyện gì xảy ra, description: Bạn làm gì, chờ thấy gì, và thấy gì }
+    attributes: { label: What happened · Chuyện gì xảy ra, description: "What you did, what you expected, what you saw · Bạn làm gì, chờ thấy gì, và thấy gì" }
     validations: { required: true }
   - type: input
     id: ban
-    attributes: { label: Bản Tinreng, description: Bấm vào Tinreng, số bản nằm cạnh tên bảng, placeholder: 0.1.8 }
+    attributes: { label: Tinreng version · Bản Tinreng, description: "Click Tinreng, the number is next to the list title · Bấm vào Tinreng, số bản nằm cạnh tên bảng", placeholder: 0.1.18 }
     validations: { required: true }
   - type: input
     id: may
-    attributes: { label: Máy và bản macOS, placeholder: "MacBook Air M2, macOS 26.1" }
+    attributes: { label: Mac and macOS version · Máy và bản macOS, placeholder: "MacBook Air M2, macOS 26.1" }
     validations: { required: true }
   - type: dropdown
     id: noi
-    attributes: { label: Đoạn chat chạy ở đâu, options: [App Claude trên Mac, Trên cloud, Claude Code, Không rõ] }
+    attributes: { label: Where the chat runs · Đoạn chat chạy ở đâu, options: [Claude app on Mac · App Claude trên Mac, Cloud · Trên cloud, Claude Code, Not sure · Không rõ] }
