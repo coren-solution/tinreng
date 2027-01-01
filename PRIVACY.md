@@ -12,7 +12,7 @@
 
 - Momki không có máy chủ, không có tài khoản, không gửi số liệu về cho người làm app.
 - Momki không đọc phím bạn gõ. Nó chỉ hỏi macOS lần gõ cuối cách đây bao lâu, để không hiện thẻ khi bạn đang gõ.
-- **Đã chép có thể chứa thứ riêng tư.** Momki bỏ qua mục mà app nguồn đánh dấu là kín, như nhiều app quản lý mật khẩu làm. App nào chép mật khẩu mà không đánh dấu thì mục đó vẫn hiện trong bảng. Đừng ghim mật khẩu. Muốn tắt hẳn: bấm chuột phải vào Momki. Claude không có công cụ nào để đọc bảng này.
+- **Đã chép tắt sẵn.** Chưa bật thì Momki không đọc bộ nhớ chép. Bật rồi thì bảng này có thể chứa thứ riêng tư. Momki bỏ qua mục mà app nguồn đánh dấu là kín, như nhiều app quản lý mật khẩu làm. App nào chép mật khẩu mà không đánh dấu thì mục đó vẫn hiện trong bảng. Đừng ghim mật khẩu. Muốn tắt lại: bấm chuột phải vào nút Đã chép, chọn **Tắt phần Đã chép**. Claude không có công cụ nào để đọc bảng này.
 - **Quyền Ghi màn hình** chỉ cần cho nút chụp vùng, và macOS chỉ hỏi khi bạn bấm nút đó lần đầu. Không cho phép thì các phần khác vẫn chạy. macOS có thể ghi quyền này cho app Claude, nên tiện ích khác cài trong Claude cũng có thể dùng được. Ảnh chụp chỉ vào bộ nhớ chép, không tạo file.
 - Momki không xin quyền Trợ năng. Khi bảng Gần đây đang mở, nó để ý có cú bấm ra ngoài hay không để tự đóng. Khi khoanh nút, nó xem vị trí cửa sổ Chrome và để ý lúc bạn cuộn hoặc bấm chuột để biết khi nào cất vòng khoanh, không đọc trang, không lưu lại các cú bấm đó.
 - Nút trên thẻ chỉ mở app, file, trang web hoặc đoạn chat khi bạn bấm. Mở ra rồi thì theo quy định của nơi đó.
