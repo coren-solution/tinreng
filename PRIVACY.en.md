@@ -2,7 +2,7 @@
 
 [Tiếng Việt](PRIVACY.md)
 
-Applies to Tinreng 0.1.x.
+Applies to Tinreng 0.1.x. The table and notes below describe the Mac version; see [the end of this page](#windows-version) for Windows.
 
 | What Tinreng keeps | Where | How to delete it |
 |---|---|---|
@@ -22,6 +22,14 @@ Applies to Tinreng 0.1.x.
 - **Screen Recording permission** is only needed for the area capture button, and macOS only asks the first time you press it. Refusing leaves the rest working. The permission is given to Tinreng, not to the Claude app. Captures go to the clipboard only; no file is created.
 - **Folder access:** when Claude puts a file from Documents, Desktop, Downloads or an external drive on a card, macOS may ask you. Tinreng only reads that file to preview it and sends it nowhere.
 - While a list is open, Tinreng watches for a click outside so it can close. When outlining a button, it checks where the Chrome window is and watches for scrolling or clicks to know when to remove the outline. It does not read the page or record those clicks.
+- **Sounds:** before playing one, Tinreng asks the system whether an app is using the microphone or playing audio, so it knows when to stay silent. It never opens the microphone, listens or records.
 - Buttons on a card open an app, file, website or chat only when you press them. From there, that place's own terms apply.
 - Your chats with Claude remain under Anthropic's policies. Tinreng does not change that.
 - Results appear on your screen, so people nearby may see them. When sharing your screen, press the bell to mute Tinreng.
+
+## Windows version
+
+- Data is kept in the `.tinreng` folder in your user folder (`%USERPROFILE%`). Delete that folder to remove it.
+- The area capture button opens the capture tool built into Windows; Tinreng does not capture anything itself.
+- There is no clipboard history, no outlining in Chrome and no automatic pasting: notes are copied and you paste them.
+- The interface runs on WebView2, a Windows component covered by Microsoft's own policies.

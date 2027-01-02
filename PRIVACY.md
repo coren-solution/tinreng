@@ -2,7 +2,7 @@
 
 [English](PRIVACY.en.md)
 
-Áp dụng cho Tinreng 0.1.x.
+Áp dụng cho Tinreng 0.1.x. Bảng và các mục dưới viết cho bản Mac; chỗ khác của bản Windows ở [cuối trang](#bản-windows).
 
 | Tinreng lưu gì | Ở đâu | Xóa thế nào |
 |---|---|---|
@@ -22,6 +22,14 @@
 - **Quyền Ghi màn hình** chỉ cần cho nút chụp vùng, và macOS chỉ hỏi khi bạn bấm nút đó lần đầu. Không cho phép thì các phần khác vẫn chạy. Quyền này ghi cho Tinreng, không ghi cho app Claude. Ảnh chụp chỉ vào bộ nhớ chép, không tạo file.
 - **Quyền đọc thư mục:** Claude đưa lên thẻ một file trong Tài liệu, Màn hình nền, Tải về hoặc ổ ngoài thì macOS có thể hỏi bạn. Tinreng chỉ đọc file đó để xem trước, không gửi đi đâu.
 - Khi bảng Gần đây đang mở, Tinreng để ý có cú bấm ra ngoài hay không để tự đóng. Khi khoanh nút, nó xem vị trí cửa sổ Chrome và để ý lúc bạn cuộn hoặc bấm chuột để biết khi nào cất vòng khoanh, không đọc trang, không lưu lại các cú bấm đó.
+- **Tiếng báo:** trước khi kêu, Tinreng hỏi máy xem có app nào đang dùng micro hay đang phát tiếng không, để biết mà im. Nó không mở micro, không nghe, không ghi âm.
 - Nút trên thẻ chỉ mở app, file, trang web hoặc đoạn chat khi bạn bấm. Mở ra rồi thì theo quy định của nơi đó.
 - Đoạn chat với Claude vẫn theo chính sách của Anthropic. Tinreng không thay đổi điều đó.
 - Kết quả hiện ngay trên màn hình, nên người ngồi cạnh có thể thấy. Khi chia sẻ màn hình, hãy bấm chuông để tắt thông báo.
+
+## Bản Windows
+
+- Dữ liệu nằm trong thư mục `.tinreng` ở thư mục người dùng của bạn (`%USERPROFILE%`), xóa thư mục đó là hết.
+- Nút chụp vùng mở công cụ chụp có sẵn của Windows, Tinreng không tự chụp.
+- Không có Bộ nhớ tạm, không khoanh nút trong Chrome, và không tự dán: góp ý được chép sẵn, bạn tự dán.
+- Giao diện chạy bằng WebView2, thành phần có sẵn của Windows, theo chính sách của Microsoft.

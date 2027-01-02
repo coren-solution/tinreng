@@ -17,8 +17,8 @@ body:
     validations: { required: true }
   - type: input
     id: may
-    attributes: { label: Mac and macOS version · Máy và bản macOS, placeholder: "MacBook Air M2, macOS 26.1" }
+    attributes: { label: Computer and system version · Máy và bản hệ điều hành, placeholder: "MacBook Air M2, macOS 26.1 / Windows 11" }
     validations: { required: true }
   - type: dropdown
     id: noi
-    attributes: { label: Where the chat runs · Đoạn chat chạy ở đâu, options: [Claude app on Mac · App Claude trên Mac, Cloud · Trên cloud, Claude Code, Not sure · Không rõ] }
+    attributes: { label: Where the chat runs · Đoạn chat chạy ở đâu, options: [Claude app on this computer · App Claude trên máy này, Cloud · Trên cloud, Claude Code, Not sure · Không rõ] }

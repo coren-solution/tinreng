@@ -24,6 +24,8 @@
 
 <p align="center"><a href="../../releases"><img src="anh/nut-tai.svg" alt="Tải Tinreng cho Mac"></a></p>
 
+<p align="center"><a href="#cài-trên-windows-bản-thử">Dùng Windows? Có bản thử</a></p>
+
 <p align="center"><img src="anh/dau-trang.jpg" width="880" alt="Đang viết trong app ghi chú thì hai ảnh Claude vừa làm xong hiện ở góc phải dưới màn hình, bên dưới là Tinreng"></p>
 
 Tinreng là app nhỏ nằm ở góc màn hình Mac. Claude làm xong, gặp lỗi hay cần bạn trả lời thì Tinreng hiện lên ngay, dù bạn đang ở app nào. Không phải mở lại từng đoạn chat để xem việc nào xong.
@@ -51,7 +53,7 @@ Tinreng là app nhỏ nằm ở góc màn hình Mac. Claude làm xong, gặp l�
   </tr>
 </table>
 
-### Để Claude trình bày
+### Để Claude trình bày (đang thử)
 
 <p align="center"><img src="anh/bang-lon.jpg" width="880" alt="Bảng lớn đang phóng vào màn hình và chiếc đèn trong ảnh, kèm một câu giải thích ở dưới"></p>
 
@@ -61,16 +63,19 @@ Nhờ Claude giải thích hay so sánh hình, Tinreng mở bảng lớn: mỗi 
 
 - **Về đúng chỗ:** thẻ có nút mở lại đoạn chat, file, hoặc trang làm ra kết quả.
 - **Góp ý trên video:** quét vào chỗ cần sửa, Tinreng ghi lại đúng giây đó kèm hình.
-- **Chọn ngay trên thẻ:** Claude hỏi A hay B thì bấm luôn trên thẻ.
+- **Chọn ngay trên thẻ (đang thử):** Claude hỏi A hay B thì bấm luôn trên thẻ.
 - **Xem ảnh kỹ hơn:** phóng to, thu nhỏ ngay trong thẻ.
+- **Kêu đúng lúc:** cần bạn hoặc bị hỏng thì kêu; có kết quả chỉ kêu khẽ khi bạn rời máy hơn một phút. Micro đang dùng hoặc máy đang khóa thì im. Chỉnh hay tắt ở nút loa.
 - **Im khi cần:** đang họp thì tắt thông báo, kết quả vẫn nằm trong Gần đây.
 - **Bộ nhớ tạm:** giữ lại những thứ bạn vừa chép để lấy lại. Phần này tắt sẵn, bạn tự bật.
 
 ## Cài
 
+Phần này cho Mac. Máy Windows xem [mục riêng](#cài-trên-windows-bản-thử).
+
 Cần có [app Claude cho máy tính](https://claude.com/download), đã đăng nhập.
 
-1. Vào [Releases](../../releases), tải file `Tinreng-….mcpb` mới nhất.
+1. Vào [Releases](../../releases), tải file `Tinreng-….mcpb` mới nhất. File có chữ `Windows` trong tên là cho máy Windows.
 2. Mở app Claude, bấm đúp vào file vừa tải, rồi bấm cài.
    Bấm đúp không được thì vào **Settings > Extensions > Advanced settings > Install Extension…** và chọn file.
 3. Mở một đoạn chat mới, gửi thử: `Dùng Tinreng hiện câu "Xin chào" lên màn hình.` Claude hỏi quyền dùng công cụ thì cho phép.
@@ -126,17 +131,30 @@ Tinreng nằm trên máy Mac, nên đoạn chat chạy trên cloud phải nối 
 
 </details>
 
+### Cài trên Windows (bản thử)
+
+Bản này mới chạy trong một máy ảo Windows 11, **chưa chạy trên máy Windows thật nào**. Cân nhắc trước khi cài trên máy bạn cần để làm việc.
+
+1. Cài [app Claude cho Windows](https://claude.com/download) và đăng nhập.
+2. Vào [Releases](../../releases), tải file `Tinreng-Windows-….mcpb`.
+3. Trong app Claude, vào **Settings > Extensions > Advanced settings > Install Extension…** rồi chọn file đó. Bấm đúp vào file không có tác dụng trên Windows.
+4. Mở một đoạn chat mới, gửi thử: `Dùng Tinreng hiện câu "Xin chào" lên màn hình.`
+
+File chưa có chữ ký số nên Windows có thể cảnh báo hoặc chặn. Cài tiếp hay không là bạn quyết. Chỉ dùng file tải từ trang Releases này, và đừng tắt phần bảo vệ của Windows để cài.
+
+Khác bản Mac: góp ý được chép sẵn, bạn tự bấm `Ctrl+V` để dán. Chưa có Bộ nhớ tạm, chưa khoanh được nút trong Chrome.
+
 ## Gỡ
 
 1. Bấm chuột phải vào Tinreng, chọn **Thoát Tinreng** (Quit Tinreng).
 2. Trong app Claude, vào **Settings > Extensions**, gỡ Tinreng.
-3. Muốn xóa hết dữ liệu: trong Finder bấm `⇧⌘G`, dán `~/Library/Application Support/`, xóa thư mục `TrungKetQua`.
+3. Muốn xóa hết dữ liệu: trong Finder bấm `⇧⌘G`, dán `~/Library/Application Support/`, xóa thư mục `TrungKetQua`. Trên Windows, xóa thư mục `.tinreng` trong thư mục người dùng của bạn (`%USERPROFILE%`).
 
 ## Dữ liệu của bạn
 
 Tinreng không có máy chủ, không cần tài khoản, không gửi gì về cho người làm app. 20 kết quả gần nhất lưu trên máy bạn, xóa được bất cứ lúc nào. Chi tiết: [PRIVACY.md](PRIVACY.md).
 
-Cài xong không phải cấp quyền nào. Dùng tới đâu macOS hỏi tới đó, không cho thì các phần khác vẫn chạy.
+Trên Mac, cài xong không phải cấp quyền nào. Dùng tới đâu macOS hỏi tới đó, không cho thì các phần khác vẫn chạy.
 
 | Quyền | Khi nào hỏi | Không cho thì mất gì |
 |---|---|---|
@@ -150,8 +168,9 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 
 ## Cần có
 
-- Mac chip Apple (M1 trở lên). Máy Intel chưa chạy được, Windows chưa có.
+- Mac chip Apple (M1 trở lên). Máy Mac Intel chưa chạy được.
 - macOS 13 trở lên. Bản thử gần đây đã chạy trên macOS 15, 26 và 27, riêng bản mới nhất chỉ thử trên macOS 27; macOS 13 và 14 chưa thử. Nền kính trong chỉ có từ macOS 26, máy cũ hơn dùng nền mờ.
+- Hoặc Windows 11, bản thử. Windows 10 chưa thử.
 - App Claude cho máy tính. Chưa dùng được với AI khác.
 
 ## Khi có gì không ổn
@@ -162,7 +181,7 @@ Lên bản mới, macOS có thể hỏi lại các quyền này.
 - **Muốn biết khi có bản mới.** Tinreng chưa tự báo. Bấm **Watch > Custom > Releases** ở đầu trang này.
 - **Chỗ khác.** Mở [Issues](../../issues/new/choose). Trang này ai cũng đọc được, nên che thông tin riêng trong ảnh chụp trước khi gửi.
 
-Đang thử, chưa chắc chạy ổn: bảng lớn, chọn đáp án ngay trên thẻ, và khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
+Đang thử, chưa chắc chạy ổn: cả bản Windows, bảng lớn, chọn đáp án ngay trên thẻ, và khoanh nút cần bấm trong Chrome khi Claude làm hộ bạn.
 
 ## Giấy phép
 
@@ -170,6 +189,6 @@ Dùng thử miễn phí, cả cho việc cá nhân lẫn công việc. Không đ
 
 Hình trên trang này chụp từ giao diện của Tinreng, đặt trên màn máy và dữ liệu mẫu.
 
-Claude là nhãn hiệu của Anthropic. Mac và macOS là nhãn hiệu của Apple Inc. Chrome là nhãn hiệu của Google LLC. Tinreng không liên kết với các hãng này và không được họ bảo trợ.
+Claude là nhãn hiệu của Anthropic. Mac và macOS là nhãn hiệu của Apple Inc. Chrome là nhãn hiệu của Google LLC. Windows là nhãn hiệu của Microsoft. Tinreng không liên kết với các hãng này và không được họ bảo trợ.
 
 <p align="center"><sub>Coren Solution</sub></p>

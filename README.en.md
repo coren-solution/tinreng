@@ -24,6 +24,8 @@
 
 <p align="center"><a href="../../releases"><img src="anh/nut-tai-en.svg" alt="Download for Mac"></a></p>
 
+<p align="center"><a href="#install-on-windows-beta">On Windows? Try the beta</a></p>
+
 <p align="center"><img src="anh/dau-trang-en.jpg" width="880" alt="While you write in a notes app, two images Claude just finished appear at the bottom right of the screen, with Tinreng below them"></p>
 
 Tinreng is a small app in the corner of your Mac screen. When Claude finishes, hits an error or needs an answer, Tinreng shows it right away, whatever app you are in.
@@ -51,19 +53,23 @@ Tinreng is a small app in the corner of your Mac screen. When Claude finishes, h
   </tr>
 </table>
 
-### Let Claude present
+### Let Claude present (experimental)
 
 <p align="center"><img src="anh/bang-lon-en.jpg" width="880" alt="A large board zoomed in on the monitor and lamp in an image, with one sentence of explanation below"></p>
 
 Ask Claude to explain or compare images and Tinreng opens a large board: one sentence per step, zoomed in on the part being discussed. You move on at your own pace.
 
-There is more: leave notes on a video at the exact second, pick A or B right on the card, zoom images, go back to the right chat, mute everything during a meeting, and an optional clipboard history that is off until you turn it on.
+There is more: leave notes on a video at the exact second, pick A or B right on the card (experimental), zoom images, go back to the right chat, mute everything during a meeting, and an optional clipboard history that is off until you turn it on.
+
+Sounds are sparing: Tinreng plays one when it needs you or something failed, and a soft one for results only when you have been away for over a minute. It stays silent while the microphone is in use or the screen is locked. Change or mute it with the speaker button.
 
 ## Install
 
+These steps are for Mac. On Windows, see [below](#install-on-windows-beta).
+
 You need the [Claude desktop app](https://claude.com/download), signed in.
 
-1. Download the latest `Tinreng-….mcpb` from [Releases](../../releases).
+1. Download the latest `Tinreng-….mcpb` from [Releases](../../releases). The file with `Windows` in its name is for Windows.
 2. Double-click it with Claude open and confirm. If that does nothing, use **Settings > Extensions > Advanced settings > Install Extension…**.
 3. In a new chat, ask: `Use Tinreng to show "Hello" on my screen.`
 4. To change the language, right-click Tinreng and choose **Language**.
@@ -115,19 +121,34 @@ Tinreng runs on your Mac, so each new cloud chat has to be connected to your com
 
 </details>
 
+### Install on Windows (beta)
+
+This build has only run in a Windows 11 virtual machine and **never on a real Windows PC**. Think twice before installing it on a computer you rely on.
+
+1. Install the [Claude app for Windows](https://claude.com/download) and sign in.
+2. Download `Tinreng-Windows-….mcpb` from [Releases](../../releases).
+3. In Claude, go to **Settings > Extensions > Advanced settings > Install Extension…** and pick the file. Double-clicking it does nothing on Windows.
+4. In a new chat, ask: `Use Tinreng to show "Hello" on my screen.`
+
+The file is not digitally signed, so Windows may warn you or block it. Whether to go on is your call. Only use a file from this Releases page, and do not turn off Windows protection to install it.
+
+Different from the Mac version: notes are copied and you press `Ctrl+V` to paste them. Clipboard history and outlining buttons in Chrome are not there yet.
+
 ## Uninstall
 
-Right-click Tinreng and choose **Quit Tinreng**, then remove it in Claude under **Settings > Extensions**. To delete its data, remove `~/Library/Application Support/TrungKetQua`.
+Right-click Tinreng and choose **Quit Tinreng**, then remove it in Claude under **Settings > Extensions**. To delete its data, remove `~/Library/Application Support/TrungKetQua`, or on Windows the `.tinreng` folder in your user folder (`%USERPROFILE%`).
 
 ## Your data
 
-Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your Mac. Full details: [PRIVACY.en.md](PRIVACY.en.md).
+Tinreng has no server, needs no account and sends nothing to its maker. Your last 20 results stay on your computer. Full details: [PRIVACY.en.md](PRIVACY.en.md).
 
-No permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, for control of the Claude app when you first send a note, so Tinreng can paste it into the chat, and for Screen Recording when you first use the area capture button. Leave control off if you are happy to paste yourself, especially before macOS 27.3, where it covers every app. While macOS is asking about a folder, the card waits for your answer. Refusing either leaves the rest working. macOS may ask again after an update.
+On a Mac, no permission is needed at install. macOS asks for folder access when Claude puts a file from Documents, Desktop or Downloads on a card, for control of the Claude app when you first send a note, so Tinreng can paste it into the chat, and for Screen Recording when you first use the area capture button. Leave control off if you are happy to paste yourself, especially before macOS 27.3, where it covers every app. While macOS is asking about a folder, the card waits for your answer. Refusing either leaves the rest working. macOS may ask again after an update.
 
 ## What you need
 
-A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 26 and 27; the newest build is tested on macOS 27 only, and 13 and 14 are untested. Intel Macs and Windows are not supported yet.
+A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 26 and 27; the newest build is tested on macOS 27 only, and 13 and 14 are untested. Intel Macs are not supported.
+
+Or Windows 11, as a beta. Windows 10 is untested.
 
 ## When something is off
 
@@ -136,7 +157,7 @@ A Mac with Apple silicon and macOS 13 or later. Recent builds ran on macOS 15, 2
 - **You sent a note and nothing happened.** Tinreng only pastes; you press Return. When it is not sure it has the right chat it does not paste, so press `⌘V` and send.
 - **Anything else.** Open an [issue](../../issues/new/choose) and hide private details in screenshots.
 
-Still experimental: the large board, picking an answer on the card, and outlining the button you need to press in Chrome.
+Still experimental: the whole Windows version, the large board, picking an answer on the card, and outlining the button you need to press in Chrome.
 
 ## License
 
@@ -144,6 +165,6 @@ Free to try, for personal use and at work. No resale, redistribution or modified
 
 Pictures on this page show Tinreng's real interface over a sample desktop with sample data.
 
-Claude is a trademark of Anthropic. Mac and macOS are trademarks of Apple Inc. Chrome is a trademark of Google LLC. Tinreng is not affiliated with or endorsed by them.
+Claude is a trademark of Anthropic. Mac and macOS are trademarks of Apple Inc. Chrome is a trademark of Google LLC. Windows is a trademark of Microsoft. Tinreng is not affiliated with or endorsed by them.
 
 <p align="center"><sub>Coren Solution</sub></p>
